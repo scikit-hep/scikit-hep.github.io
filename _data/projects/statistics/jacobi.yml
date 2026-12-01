@@ -1,0 +1,10 @@
+name: jacobi
+projlogo: /assets/images/projlogo/logo_jacobi.svg
+description: Fast numerical derivatives and error propagation.
+url: https://github.com/scikit-hep/jacobi
+docs: https://scikit-hep.org/jacobi/
+# affiliated: set to true for affiliated packages
+# repo: only if different from url
+badges:
+  pypi: jacobi
+  conda-forge: jacobi

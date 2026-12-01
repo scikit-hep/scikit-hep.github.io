@@ -5,6 +5,8 @@ permalink: /news/
 nav_order: 2
 ---
 
+**December 2026:** Package `jacobi` joined Scikit-HEP.
+
 **August 2026:** Scikit-HEP turns 10!
 
 **July 2026:** Package `HistServ` joined Scikit-HEP.

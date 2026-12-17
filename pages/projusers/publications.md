@@ -261,6 +261,7 @@ over 220 publications cite its JOSS paper (list from [here](https://inspirehep.n
 
 ### Particle Physics Phenomenology
 
+- [arXiv:2612.26443 [hep-ph]](https://arxiv.org/abs/2612.26443) - cites `pylhe`, Scikit-HEP project.
 - [arXiv:2611.02185 [hep-ph]](https://arxiv.org/abs/2611.02185) - cites `Particle`, Scikit-HEP project.
 - [arXiv:2610.02318 [hep-ph]](https://arxiv.org/abs/2610.02318) - cites `DecayLanguage`, `Particle`, Scikit-HEP project.
 - [arXiv:2607.04481 [hep-ph]](https://arxiv.org/abs/2607.04481) - cites `iminuit`.
